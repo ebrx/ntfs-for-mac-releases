@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "version": "0.3.1",
+  "build": 11,
+  "macOS": "27.3",
+  "system_build": "26C62",
+  "macFUSE": "5.4.0",
+  "app_sha256": "645e027e25fbb29b6dd9f012bd1b5f1e57f663ebe22ad3931a183929c7bef6cd",
+  "helper_sha256": "cd7805c45a3462bf1c75186240fe64d4893db2374055d8d99c00427617d52321",
+  "runtime_image_checks_passed": [
+    "bad_registry_rejected",
+    "bad_serial_rejected",
+    "daemon_restart",
+    "independent_readback",
+    "normal_eject",
+    "ordinary_image",
+    "process_identity",
+    "raw_rw",
+    "readonly_EROFS",
+    "readonly_image_hash",
+    "same_mount_source",
+    "same_volume_copy"
+  ],
+  "helper_write_access_validated": true,
+  "physical_disk_scope": "0.3.1 before documentation and validation resource updates and re-signing: 4 MiB write, same-directory copy, Unicode rename, readback, cleanup and read-only remount. No claim of a full-volume integrity scan.",
+  "fresh_machine_installation_tested": false,
+  "notarized": false,
+  "installer_signed": false
+}

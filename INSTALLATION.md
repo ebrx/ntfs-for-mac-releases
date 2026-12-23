@@ -1,6 +1,8 @@
 # 安装与首次设置
 
-适用版本：**v0.3.0**；Apple Silicon（M 系列）/ **macOS 26.4–27.x** / macFUSE 5.4.0。不再按精确构建号拒绝安装；每台 Mac 必须通过自动镜像自检。
+适用版本：**v0.3.1**；Apple Silicon（M 系列）/ **macOS 26.4–27.x** / macFUSE 5.4.0。不再按精确构建号拒绝安装；每台 Mac 必须通过自动镜像自检。
+
+**macOS 更新后磁盘变成只读？** 打开「系统设置 → 通用 → 登录项与扩展 → 按应用 → macFUSE 右侧的 ⓘ」，打开 **macFUSE** 和 **macFUSE (local)**。如果列表中没有这两项，先在应用中点击「恢复 macFUSE 注册」。返回应用会自动检测，也可点击「重新检测」。通过本机自检后即可继续使用。
 
 **一体安装包负责安装组件，以下系统授权仍需分别开启。** 安装成功、激活成功，都不代表所有权限已经获准。请使用最新版，不要另外拖入旧 ZIP 中的应用。
 
@@ -20,7 +22,7 @@
 
 ## 1. 下载并安装一体包
 
-从[最新正式版](https://github.com/ebrx/ntfs-for-mac-releases/releases/latest)下载 [NTFS-for-Mac-Community-0.3.0-All-in-One-arm64.pkg](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.0/NTFS-for-Mac-Community-0.3.0-All-in-One-arm64.pkg)。双击，按「继续 → 同意 → 安装」完成。
+从[最新正式版](https://github.com/ebrx/ntfs-for-mac-releases/releases/latest)下载 [NTFS-for-Mac-Community-0.3.1-All-in-One-arm64.pkg](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.1/NTFS-for-Mac-Community-0.3.1-All-in-One-arm64.pkg)。双击，按「继续 → 同意 → 安装」完成。
 
 包含主应用、NTFS-3G 和官方 macFUSE 5.4.0；已有同版本 macFUSE 时跳过依赖重装。主应用安装到 `/Applications/NTFS for Mac Community.app`。`Source code`、`third-party-source` 都不是安装包。
 
@@ -97,7 +99,7 @@
 
 ## 更新或移除
 
-更新无需先手动删除应用。打开旧社区版 → 设置（⌘,）→「准备更新或卸载」→ 等待写入停止、辅助服务注销 → 按 ⌘Q 退出 → 安装新版一体包，或移除应用。激活码保留，不清理用户磁盘文件；从 0.2.x 升级 0.3.0 时，旧通用码需免费换成机器码绑定码。
+更新无需先手动删除应用。打开旧社区版 → 设置（⌘,）→「准备更新或卸载」→ 等待写入停止、辅助服务注销 → 按 ⌘Q 退出 → 安装新版一体包，或移除应用。激活码保留，不清理用户磁盘文件；从 0.2.x 升级到 0.3.1 时，旧通用码需免费换成机器码绑定码。
 
 旧版因“依赖不可用或签名无效”无法准备时，先按 [旧版恢复步骤](FAQ.md#依赖不可用或签名无效无法准备更新) 安装官方 macFUSE 5.4.0 恢复包，再准备更新并退出。新包不能直接替换仍在运行的旧服务。
 

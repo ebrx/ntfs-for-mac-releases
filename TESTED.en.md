@@ -1,6 +1,10 @@
 # Tested scope
 
-Updated **2026-10-28**. Current stable release: **0.3.0**. [Machine-readable evidence](validation/0.3.0.json).
+Updated **2026-12-23**. Current stable release: **0.3.1**. [Machine-readable evidence](validation/0.3.1.json).
+
+## macOS 27.3 (26C62) · 0.3.1 build 11
+
+The final signed app passed all 12 disposable-image checks with macFUSE 5.4.0. The helper confirmed write readiness. The same app before signing the reduced validation resource was tested on an external NTFS drive for writing, same-folder copying, Unicode renaming, readback and read-only remounting. The helper and NTFS engine are unchanged. Clean-machine installation and all device and metadata combinations remain unverified.
 
 ## macOS 27.2 post-upgrade feedback
 

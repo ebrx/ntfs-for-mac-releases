@@ -10,12 +10,16 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 当前版本 | **0.3.0** |
-| 安装文件 | [NTFS-for-Mac-Community-0.3.0-All-in-One-arm64.pkg](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.0/NTFS-for-Mac-Community-0.3.0-All-in-One-arm64.pkg) |
+| 当前版本 | **0.3.1** |
+| 安装文件 | [NTFS-for-Mac-Community-0.3.1-All-in-One-arm64.pkg](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.1/NTFS-for-Mac-Community-0.3.1-All-in-One-arm64.pkg) |
 | 适用范围 | Apple Silicon（M 系列），macOS 26.4–27.x；每台 Mac 须通过自检 |
 | 包含组件 | 主应用、NTFS-3G、官方 macFUSE 5.4.0 |
-| 完整性校验 | [SHA256SUMS](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.0/SHA256SUMS) |
+| 完整性校验 | [SHA256SUMS](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.1/SHA256SUMS) |
 | 授权 | 免费、永久、离线、机器码绑定；[领取步骤](ACTIVATION.md) |
+
+**0.3.1 更新** · 修复侧栏和顶部内容显示，将「在访达中打开」移至磁盘名称下方。[macOS 27.3 测试结果](TESTED.md)
+
+**macOS 更新后磁盘变成只读？** 打开「系统设置 → 通用 → 登录项与扩展 → 按应用 → macFUSE 右侧的 ⓘ」，打开 **macFUSE** 和 **macFUSE (local)**。如果列表中没有这两项，先在应用中点击「恢复 macFUSE 注册」。返回应用会自动检测，也可点击「重新检测」。通过本机自检后即可继续使用。
 
 **新用户只下载上面的 All-in-One `.pkg`。** `Source code` 是公开文档仓库归档，`third-party-source` 是依赖源码；都不是安装器。
 
@@ -37,7 +41,7 @@
 
 ## 从这里开始
 
-**0.3.0：Apple 芯片（含 M5）、macOS 26.4–27.x、macFUSE 5.4.0。** 不再按精确构建号限制安装；激活后必须通过本机自动镜像自检才开放实盘写入。系统、应用或依赖更新后重新自检。安装支持范围不等于所有芯片、系统和设备已验收。
+**0.3.1：Apple 芯片（含 M5）、macOS 26.4–27.x、macFUSE 5.4.0。** 不再按精确构建号限制安装；激活后必须通过本机自动镜像自检才开放实盘写入。系统、应用或依赖更新后重新自检。安装支持范围不等于所有芯片、系统和设备已验收。
 
 1. 从[最新正式版](https://github.com/ebrx/ntfs-for-mac-releases/releases/latest)下载上表的 All-in-One PKG，双击安装；已有同版本 macFUSE 会跳过重装。
 2. 按 [详细安装步骤](INSTALLATION.md) 分别完成安装包/应用安全放行、两个 macFUSE 文件系统扩展开关、社区版后台服务批准及完全磁盘访问；开权限后正常退出重开。
@@ -47,7 +51,7 @@
 
 **首次设置完成、为该磁盘选择自动写入后，应用运行期间再次插入会自动检查并挂载。** 新磁盘需单独选择；还可勾选“自动开启写入后打开 Finder”。没有卷 UUID 的设备使用经过核对的 NTFS 序列号及容量记住选择，盘符、名称或接口变化不影响识别；无法读取有效持久身份时仅手动写入。拔线前正常弹出。安装合并为一个入口，macOS 的首次安全与权限确认仍需本人操作。
 
-[详细安装顺序](INSTALLATION.md) · [常见问题](FAQ.md) · [English installation](INSTALLATION.en.md) · [PKG 校验值](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.0/SHA256SUMS) · [当前包版本](https://github.com/ebrx/ntfs-for-mac-releases/blob/main/downloads/latest.json)
+[详细安装顺序](INSTALLATION.md) · [常见问题](FAQ.md) · [English installation](INSTALLATION.en.md) · [PKG 校验值](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.1/SHA256SUMS) · [当前包版本](https://github.com/ebrx/ntfs-for-mac-releases/blob/main/downloads/latest.json)
 
 下载以 **GitHub 最新 Release** 为准，版本号、文件名与 SHA-256 一并列出。旧版安装包已撤下，变更记录和第三方源码保留[归档](ARCHIVE.md)。
 
@@ -63,7 +67,7 @@ Releases 中的 `Source code` 是本公开仓库的说明材料；`third-party-s
 
 软件目前处于早期测试阶段，仍可能存在不稳定或兼容性问题。免费激活码仅用于尽量控制初期试用范围，避免问题影响过多用户；通过私信领取，也让你在遇到问题时知道如何联系作者、反馈情况和获取更新。没有其他目的。激活码免费领取、永久有效、离线验证。
 
-0.3.0 的 NTFSM2 授权绑定应用生成的机器码，不绑定 Apple ID 或账号。机器码来自硬件 UUID 的应用专用域隔离哈希，不要求原始 Mac 序列号，不自动上传；由用户自行复制发给作者。界面和 root 辅助服务各自计算本机身份并校验签名及绑定。旧 NTFSM1 仍供旧版使用，升级需重新免费领码；同机常规重装和更新保留，换机或主板身份变化需重签。不宣称绝对防破解，离线码没有远程撤销；永久授权不等于永久支持所有系统。
+0.3.1 的 NTFSM2 授权绑定应用生成的机器码，不绑定 Apple ID 或账号。机器码来自硬件 UUID 的应用专用域隔离哈希，不要求原始 Mac 序列号，不自动上传；由用户自行复制发给作者。界面和 root 辅助服务各自计算本机身份并校验签名及绑定。旧 NTFSM1 仍供旧版使用，升级需重新免费领码；同机常规重装和更新保留，换机或主板身份变化需重签。不宣称绝对防破解，离线码没有远程撤销；永久授权不等于永久支持所有系统。
 
 ## 当前验证范围
 
@@ -71,7 +75,7 @@ Releases 中的 `Source code` 是本公开仓库的说明材料；`third-party-s
 
 [27.2 反馈记录](validation/2026-10-28-macos27.2-feedback.json)。
 
-当前 0.3.0 在 macOS 26.6.2（25G83）通过本机安装、十二项完整镜像自检，以及本次真实 Drive 同目录复制补充测试；用户再次亲自测试通过。副本保留、原文件哈希不变。完整环境、历史记录和剩余限制见[已验证范围](TESTED.md)。
+历史版本 0.3.0 在 macOS 26.6.2（25G83）通过本机安装、十二项完整镜像自检，以及本次真实 Drive 同目录复制补充测试；用户再次亲自测试通过。副本保留、原文件哈希不变。完整环境、历史记录和剩余限制见[已验证范围](TESTED.md)。
 
 
 0.3.0 的实际本机安装、简化后的实际界面和完整镜像链路结果见 [发布验证记录](validation/0.3.0.json)。macOS 27.2 已有升级后成功运行反馈；该系统完整链路的独立记录仍待补充；此前反馈截图中的 TUXERA_NTFS 由另一驱动挂载，不能计入本软件验收。两个 macFUSE 扩展都需独立开启。

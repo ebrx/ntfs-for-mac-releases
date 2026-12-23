@@ -1,6 +1,6 @@
 # Free activation: illustrated guide
 
-For **NTFS for Mac Community 0.3.0**. Follow this order: **installation and OS approvals → request a bound code → activate → automatic self-test → expendable-drive test**.
+For **NTFS for Mac Community 0.3.1**. Follow this order: **installation and OS approvals → request a bound code → activate → automatic self-test → expendable-drive test**.
 
 [Latest release](https://github.com/ebrx/ntfs-for-mac-releases/releases/latest) · [Installation first](INSTALLATION.en.md) · [中文教程](ACTIVATION-GUIDE.md)
 
@@ -29,7 +29,7 @@ Click **② Copy machine code**. It starts with **`NTFSM-`** and identifies this
 
 Open the [Bilibili demonstration](https://www.bilibili.com/video/BV1Lmp36JEz7/), visit creator **码上实现 / Code It Real** through the author avatar and send a **Bilibili private message**:
 
-> I'd like to try NTFS for Mac Community 0.3.0.
+> I'd like to try NTFS for Mac Community 0.3.1.
 > Machine code: [paste the complete code copied from the app]
 > Chip: [model, for example M3]
 > macOS: [version and build]
@@ -52,7 +52,7 @@ The author replies with a machine-bound activation code starting with **`NTFSM2.
 
 Click **④ Activate for free**. After success, open Settings again and confirm **Permanently activated**. The status in Settings and the green label in the activation sheet both confirm activation.
 
-Activation is free, perpetual and verified offline, without an online account. The same code survives ordinary reinstalls and updates on that Mac. Another Mac or a major hardware identity change requires free reissue. Legacy NTFSM1 generic codes do not activate 0.3.0; request a new bound code for free.
+Activation is free, perpetual and verified offline, without an online account. The same code survives ordinary reinstalls and updates on that Mac. Another Mac or a major hardware identity change requires free reissue. Legacy NTFSM1 generic codes do not activate 0.3.1; request a new bound code for free.
 
 ## 5. Wait for self-test, then use an expendable drive
 

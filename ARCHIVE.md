@@ -1,11 +1,12 @@
 # 历史版本归档 / Archived releases
 
-当前请使用 [**最新正式版 0.3.0**](https://github.com/ebrx/ntfs-for-mac-releases/releases/latest)。历史应用安装包（PKG/ZIP）已撤下，不再作为下载入口；Release 记录、标签、历史测试及所需第三方源码/许可材料保留。旧版不会继续更新，不建议从非官方转载下载旧包。
+当前请使用 [**最新正式版 0.3.1**](https://github.com/ebrx/ntfs-for-mac-releases/releases/latest)。0.2.x 历史应用安装包（PKG/ZIP）已撤下，不再作为下载入口；Release 记录、标签、历史测试及所需第三方源码/许可材料保留。旧版不会继续更新，不建议从非官方转载下载旧包。
 
-Use the [latest stable release](https://github.com/ebrx/ntfs-for-mac-releases/releases/latest). Old application PKG/ZIP downloads have been withdrawn. Release history, tags, original test records and corresponding third-party source/license materials remain. Historical passes are not reclassified as validation of the current release or another OS.
+Use the [latest stable release](https://github.com/ebrx/ntfs-for-mac-releases/releases/latest). Old 0.2.x application PKG/ZIP downloads have been withdrawn. Release history, tags, original test records and corresponding third-party source/license materials remain. Historical passes are not reclassified as validation of the current release or another OS.
 
 | 版本 / Version | 原发布说明 / Original release | 状态 / Status |
 | --- | --- | --- |
+| [v0.3.0](https://github.com/ebrx/ntfs-for-mac-releases/releases/tag/v0.3.0) | NTFS for Mac Community 0.3.0 | 上一正式版 / Previous stable |
 | `v0.2.7-experimental.macos27.1` | NTFS for Mac Community 0.2.7-experimental.macos27.1 — macOS 27 自动自检内测版 | 已归档 / Archived |
 | `v0.2.5-preview.1` | NTFS for Mac Community 0.2.5-preview.1 — 自动写入与 Finder | 已归档 / Archived |
 | `v0.2.4-preview.1` | NTFS for Mac Community 0.2.4-preview.1 — 新设备写入兼容修复 | 已归档 / Archived |

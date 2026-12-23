@@ -10,12 +10,16 @@ A free NTFS write utility for Mac, with a native SwiftUI interface in Chinese an
 
 | Item | Details |
 | --- | --- |
-| Current version | **0.3.0** |
-| Installer | [NTFS-for-Mac-Community-0.3.0-All-in-One-arm64.pkg](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.0/NTFS-for-Mac-Community-0.3.0-All-in-One-arm64.pkg) |
+| Current version | **0.3.1** |
+| Installer | [NTFS-for-Mac-Community-0.3.1-All-in-One-arm64.pkg](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.1/NTFS-for-Mac-Community-0.3.1-All-in-One-arm64.pkg) |
 | Eligibility | Apple Silicon, macOS 26.4–27.x; per-Mac self-test required |
 | Included | App, NTFS-3G and official macFUSE 5.4.0 |
-| Integrity | [SHA256SUMS](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.0/SHA256SUMS) |
+| Integrity | [SHA256SUMS](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.1/SHA256SUMS) |
 | Activation | Free, perpetual, offline and machine-bound; [request a code](ACTIVATION.en.md) |
+
+**New in 0.3.1** · Improved sidebar and header layout. Open in Finder is now directly below the drive name. [macOS 27.3 results](TESTED.en.md)
+
+**Drive read-only after a macOS update?** Open System Settings → General → Login Items & Extensions → By App → macFUSE ⓘ. Enable **macFUSE** and **macFUSE (local)**. If the entries are missing, click **Restore macFUSE registration** in the app first. Return to the app to resume checking or click **Check again**. Writing requires a successful local self-test.
 
 **Install only the All-in-One `.pkg` above.** `Source code` archives contain this public documentation repository; `third-party-source` contains dependency sources. Neither is an installer.
 
@@ -37,7 +41,7 @@ The video shows the app switching an NTFS drive from read-only to writable, then
 
 ## Start here
 
-**0.3.0: Apple Silicon (including M5), macOS 26.4–27.x, macFUSE 5.4.0.** Installation uses a version range rather than an exact OS build whitelist. Activation and automatic disposable-image self-test must pass on this Mac before physical writing. OS, app, helper or dependency updates trigger a fresh test. Eligibility is not a claim that every chip, OS and device has been tested.
+**0.3.1: Apple Silicon (including M5), macOS 26.4–27.x, macFUSE 5.4.0.** Installation uses a version range rather than an exact OS build whitelist. Activation and automatic disposable-image self-test must pass on this Mac before physical writing. OS, app, helper or dependency updates trigger a fresh test. Eligibility is not a claim that every chip, OS and device has been tested.
 
 1. Open the [latest stable release](https://github.com/ebrx/ntfs-for-mac-releases/releases/latest), download the All-in-One PKG listed above and double-click it. Matching macFUSE is retained.
 2. Follow the [English installation guide](INSTALLATION.en.md) to allow the installer/app, enable both macFUSE file-system extensions, approve the community background service, and grant Full Disk Access. After granting permissions, quit the app normally and reopen it.
@@ -47,7 +51,7 @@ The all-in-one package installs the components, but you must still approve each 
 
 **After initial setup and enabling automatic writing for a drive, reconnecting it while the app is running triggers a check and mount automatically.** Configure new drives separately. You can also enable “Open Finder after automatically enabling writing.” For devices without a volume UUID, the app remembers your choice using a verified NTFS serial number and capacity; changes to the drive letter, name, or interface do not change that identity. If it cannot read a valid persistent identity, writing must be enabled manually. Eject normally before disconnecting. The package combines installation into one entry point; first-time macOS security and permission approvals still require your action.
 
-[English installation guide](INSTALLATION.en.md) · [English FAQ](FAQ.en.md) · [中文安装步骤](INSTALLATION.md) · [PKG checksum](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.0/SHA256SUMS) · [Current package version](https://github.com/ebrx/ntfs-for-mac-releases/blob/main/downloads/latest.json)
+[English installation guide](INSTALLATION.en.md) · [English FAQ](FAQ.en.md) · [中文安装步骤](INSTALLATION.md) · [PKG checksum](https://github.com/ebrx/ntfs-for-mac-releases/releases/download/v0.3.1/SHA256SUMS) · [Current package version](https://github.com/ebrx/ntfs-for-mac-releases/blob/main/downloads/latest.json)
 
 Use **GitHub Releases** for the current version, installer filename and SHA-256. Old application installers have been withdrawn; changelogs and corresponding third-party sources remain [archived](ARCHIVE.md).
 
@@ -63,7 +67,7 @@ The release page's `Source code` downloads contain this public repository's docu
 
 The app is in early testing and may still have stability or compatibility issues. Free activation codes help keep the initial testing group manageable. Requesting one by private message also gives you a way to reach the creator, report problems, and get updates. The codes are free, have no expiration, and are verified offline.
 
-NTFSM2 codes in 0.3.0 are bound to the application machine code, not an Apple ID or account. It is a domain-separated hash of the hardware UUID, not the raw Mac serial number. Nothing is automatically uploaded: users copy it to the author for signing. Both GUI and root helper derive their own host identity and verify the signature and match. Same-Mac ordinary reinstalls and updates retain the code; another Mac or major hardware identity changes require free reissue. There is no remote revocation and no claim of unbreakable DRM. Permanent licensing does not promise support for all future systems.
+NTFSM2 codes in 0.3.1 are bound to the application machine code, not an Apple ID or account. It is a domain-separated hash of the hardware UUID, not the raw Mac serial number. Nothing is automatically uploaded: users copy it to the author for signing. Both GUI and root helper derive their own host identity and verify the signature and match. Same-Mac ordinary reinstalls and updates retain the code; another Mac or major hardware identity changes require free reissue. There is no remote revocation and no claim of unbreakable DRM. Permanent licensing does not promise support for all future systems.
 
 ## Current validation scope
 

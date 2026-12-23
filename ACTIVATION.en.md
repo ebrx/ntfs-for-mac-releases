@@ -1,6 +1,6 @@
 # Free activation and feedback
 
-For **0.3.0**. Activation is free, perpetual and verified offline. There is no subscription, advertising or online activation.
+For **0.3.1**. Activation is free, perpetual and verified offline. There is no subscription, advertising or online activation.
 
 **First time? Follow the [illustrated activation guide](ACTIVATION-GUIDE.en.md)** for the Settings entry, machine code, paste field and self-test.
 
@@ -13,12 +13,12 @@ Open the [Bilibili demonstration](https://www.bilibili.com/video/BV1Lmp36JEz7/),
 | Item | Where to find it | Needed? |
 | --- | --- | --- |
 | Application machine code `NTFSM-…` | App → Free Activation → Copy Machine Code | Required to sign a code for your Mac |
-| App version | App → About; current release is 0.3.0 | Include it to identify the correct release |
+| App version | App → About; current release is 0.3.1 | Include it to identify the correct release |
 | Chip model and macOS version/build | About This Mac; click the OS version for its build | Recommended for compatibility checks |
 
 Suggested private message:
 
-> I'd like to try NTFS for Mac Community 0.3.0. Machine code: [paste from app]. Chip: [model]. macOS: [version and build]. I will report the steps and errors if I encounter an issue.
+> I'd like to try NTFS for Mac Community 0.3.1. Machine code: [paste from app]. Chip: [model]. macOS: [version and build]. I will report the steps and errors if I encounter an issue.
 
 No Apple ID, raw Mac serial number, account password, payment details or disk files are required. The machine code is an application-domain-separated hash of the hardware UUID. Nothing is uploaded automatically. The author uses the privately supplied machine code to issue activation and does not publish it.
 
@@ -28,7 +28,7 @@ No Apple ID, raw Mac serial number, account password, payment details or disk fi
 2. Complete the separate filesystem extension, background helper and Full Disk Access approvals in the [installation guide](INSTALLATION.en.md). Activation grants no OS permission.
 3. Wait for the automatic disposable-image self-test. After it passes, start with a disk containing no important data. Report the complete error if it fails.
 
-The same code survives ordinary reinstalls and updates on that Mac. A different Mac or major hardware identity change requires free reissue. Legacy NTFSM1 codes do not activate 0.3.0; request a new machine-bound code for free. Perpetual activation does not promise support for all future systems. Offline activation has no remote revocation and is not claimed to be unbreakable.
+The same code survives ordinary reinstalls and updates on that Mac. A different Mac or major hardware identity change requires free reissue. Legacy NTFSM1 codes do not activate 0.3.1; request a new machine-bound code for free. Perpetual activation does not promise support for all future systems. Offline activation has no remote revocation and is not claimed to be unbreakable.
 
 ## Why free activation is required
 
